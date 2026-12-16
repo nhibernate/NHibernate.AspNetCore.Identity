@@ -1,5 +1,14 @@
 # Changelogs for NHibernate.AspNetCore.Identity
 
+## 11.0.0
+
+- Update to .NET 11.0;
+- Update Microsoft packages to 11.0.1;
+- Update NHibernate.Extensions to 11.0.0, Npgsql to 11.0.0;
+- Update Microsoft.NET.Test.Sdk to 18.13.0, NUnit3TestAdapter to 6.4.0;
+- Update SQLitePCLRaw.bundle_e_sqlite3 to 3.0.5;
+- Remove unused Dapper package version declaration;
+
 ## 10.0.5
 
 - Update Microsoft packages to 10.0.15;
